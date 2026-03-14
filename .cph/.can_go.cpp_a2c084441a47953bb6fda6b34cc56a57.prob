@@ -1,0 +1,1 @@
+{"name":"Local: can_go","url":"c:\\Users\\HP\\Desktop\\Phitron Programming\\Graph\\can_go.cpp","tests":[{"id":1773472310331,"input":"5 8\n########\n#.A#...#\n#.##.#B#\n#......#\n########","output":"YES"}],"interactive":false,"memoryLimit":1024,"timeLimit":3000,"srcPath":"c:\\Users\\HP\\Desktop\\Phitron Programming\\Graph\\can_go.cpp","group":"local","local":true}
